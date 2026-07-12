@@ -90,21 +90,6 @@ references when rewriting the candidate's bullets — so rewrites follow
 proven structure (verb, mechanism, quantified result) instead of generic
 LLM filler.
 
-To make this genuinely useful, replace the seed data with real, anonymized
+To make this more useful, replace the seed data with real, anonymized
 strong bullets relevant to the roles you're targeting, or call
 `rag.add_custom_example(...)` to grow the collection over time.
-
-## Notes / things to harden before treating this as production
-
-- No auth, no rate limiting, no file-size cap on uploads — add these before
-  deploying anywhere public.
-- The PDF bullet-extraction is heuristic (looks for bullet markers, falls
-  back to action-verb sentence matching). Resumes with unusual formatting
-  or scanned/image-only PDFs won't parse well — you'd want OCR
-  (e.g. `pytesseract`) for the latter.
-- Swap ChromaDB's `PersistentClient` for a hosted Pinecone client if you
-  want the knowledge base shared across multiple backend instances —
-  `rag.py` isolates that logic so the rest of the app doesn't need to change.
-- The Anthropic model name is set via `ANTHROPIC_MODEL` in `.env`
-  (defaults to `claude-sonnet-5`) — check
-  https://docs.claude.com for the current recommended model string.
