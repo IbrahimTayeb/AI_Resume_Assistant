@@ -1,0 +1,67 @@
+.app-shell {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 56px 24px 80px;
+}
+
+.masthead {
+  border-bottom: 2px solid var(--desk-line);
+  padding-bottom: 28px;
+  margin-bottom: 40px;
+}
+
+.masthead-top {
+  display: flex;
+  justify-content: space-between;
+  color: #8b8f9c;
+  margin-bottom: 18px;
+}
+
+.masthead h1 {
+  font-family: var(--serif);
+  font-size: clamp(2.6rem, 6vw, 4rem);
+  font-weight: 700;
+  margin: 0 0 12px;
+  letter-spacing: -0.01em;
+  position: relative;
+  display: inline-block;
+}
+
+.masthead h1::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  right: -6px;
+  bottom: 10px;
+  height: 12px;
+  background: var(--red);
+  opacity: 0.28;
+  z-index: -1;
+  transform: skewX(-6deg);
+}
+
+.masthead-sub {
+  font-size: 1.05rem;
+  color: #c7c9d2;
+  max-width: 56ch;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.error-strip {
+  background: var(--red-dim);
+  border: 1px solid var(--red);
+  color: #ffd9d2;
+  padding: 16px 18px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.page-footer {
+  margin-top: 64px;
+  padding-top: 20px;
+  border-top: 1px solid var(--desk-line);
+  color: #6b6f7c;
+  text-transform: none;
+  letter-spacing: 0;
+}

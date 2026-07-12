@@ -1,0 +1,168 @@
+.upload-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 40px;
+}
+
+@media (max-width: 760px) {
+  .upload-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.field-label {
+  display: block;
+  color: #9a9eab;
+  margin-bottom: 10px;
+}
+
+.dropzone {
+  border: 1.5px dashed var(--desk-line);
+  border-radius: 8px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  background: var(--desk-raised);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.dropzone:hover {
+  border-color: #4a4e5c;
+}
+
+.dropzone.drag {
+  border-color: var(--red);
+  background: var(--red-dim);
+}
+
+.dropzone.filled {
+  border-style: solid;
+  border-color: var(--green);
+}
+
+.dz-title {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+}
+
+.dz-hint {
+  color: #7d818e;
+  font-size: 0.85rem;
+}
+
+.dz-file {
+  font-family: var(--mono);
+  font-size: 0.95rem;
+  color: var(--paper);
+  word-break: break-all;
+}
+
+.jd-textarea {
+  width: 100%;
+  background: var(--desk-raised);
+  border: 1.5px solid var(--desk-line);
+  border-radius: 8px;
+  color: var(--paper);
+  padding: 14px;
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.jd-textarea:focus {
+  border-color: var(--red);
+  outline: none;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.text-input {
+  width: 100%;
+  background: var(--desk-raised);
+  border: 1.5px solid var(--desk-line);
+  border-radius: 6px;
+  color: var(--paper);
+  padding: 10px 12px;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+}
+
+.text-input:focus {
+  border-color: var(--red);
+  outline: none;
+}
+
+.submit-btn {
+  margin-top: 26px;
+  background: var(--red);
+  color: #fff5f2;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.15s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.submit-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.process-col {
+  border-left: 1px solid var(--desk-line);
+  padding-left: 28px;
+}
+
+.stage-list {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.stage {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  color: #5c606d;
+  font-size: 0.92rem;
+  transition: color 0.2s ease;
+}
+
+.stage.active {
+  color: var(--paper);
+}
+
+.stage.idle {
+  color: #8b8f9c;
+}
+
+.stage-index {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--red);
+  width: 20px;
+}
+
+.process-note {
+  margin-top: 24px;
+  font-size: 0.85rem;
+  color: #767a87;
+  line-height: 1.5;
+}

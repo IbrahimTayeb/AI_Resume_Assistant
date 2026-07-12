@@ -1,0 +1,78 @@
+:root {
+  /* Desk / surface */
+  --desk: #14151a;
+  --desk-raised: #1c1e26;
+  --desk-line: #2c2f3a;
+
+  /* Paper */
+  --paper: #faf7f0;
+  --paper-dim: #f0ebdd;
+  --ink: #201d17;
+  --ink-soft: #5c5648;
+
+  /* Pen colors */
+  --red: #c1392b;
+  --red-dim: #c1392b1a;
+  --green: #2f6e4f;
+  --green-dim: #2f6e4f1a;
+  --amber: #a9761b;
+  --amber-dim: #a9761b1a;
+
+  --serif: "Source Serif 4", Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --sans: "Inter", -apple-system, sans-serif;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--desk);
+  color: var(--paper);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-image:
+    radial-gradient(circle at 15% 0%, rgba(193, 57, 43, 0.06), transparent 40%),
+    radial-gradient(circle at 85% 20%, rgba(47, 110, 79, 0.05), transparent 45%);
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: var(--red);
+}
+
+::selection {
+  background: var(--red);
+  color: var(--paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+.mono-label {
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
